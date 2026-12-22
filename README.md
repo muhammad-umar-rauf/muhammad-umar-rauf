@@ -19,5 +19,5 @@ Most of my work is in private client repositories, so the code is not public.
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/muhammad-umar-rauf/
+- LinkedIn: - LinkedIn: [muhammad-umar-rauf](https://www.linkedin.com/in/muhammad-umar-rauf/)
 - Email: umarrauf466@gmail.com

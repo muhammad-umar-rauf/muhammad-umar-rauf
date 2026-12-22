@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Muhammad Umar Rauf
 
-<!--
-**umarrauf0466/umarrauf0466** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Software Engineer** at Metaviz Pro, based in Lahore, Pakistan.
 
-Here are some ideas to get you started:
+I build mobile and web applications, from the user interface to the backend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- **Mobile:** Flutter, Dart
+- **Backend:** Node.js, TypeScript, Strapi
+- **Other:** AI automation, Git
+
+## Selected Work
+
+Most of my work is in private client repositories, so the code is not public.
+
+- **Diet app:** frontend and backend development
+- **BigCommerce project:** backend development
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/muhammad-umar-rauf/
+- Email: umarrauf466@gmail.com

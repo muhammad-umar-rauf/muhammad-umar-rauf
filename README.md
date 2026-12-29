@@ -1,44 +1,34 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F2A5F,50:2563EB,100:7C3AED&height=130&section=header&text=Muhammad%20Umar%20Rauf&fontColor=FFFFFF&fontSize=36&fontAlignY=42&desc=Full-Stack%20Software%20Engineer&descSize=16&descAlignY=70&animation=fadeIn" width="100%" alt="Muhammad Umar Rauf, Full-Stack Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:2B0A10,50:5C1220,100:8A1E2D&height=130&section=header&text=Muhammad%20Umar%20Rauf&fontColor=FFFFFF&fontSize=36&fontAlignY=42&desc=Full%20Stack%20Developer&descSize=16&descAlignY=70&animation=fadeIn" width="100%" alt="Muhammad Umar Rauf, Full Stack Developer" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=700&color=8B5CF6&center=true&vCenter=true&width=600&height=45&lines=Flutter+apps+for+iOS+and+Android;APIs+with+Node.js+and+FastAPI;Websites+with+React+and+Next.js;AI+voice+agents+and+automation" alt="Flutter apps, APIs, websites and AI automation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=700&color=C9A227&center=true&vCenter=true&width=650&height=45&lines=Flutter+apps+for+iOS+and+Android;AI+voice+agents+and+chatbots;Websites+with+Next.js+and+React;Backends+with+FastAPI+and+Node.js" alt="Flutter apps, AI voice agents, websites and backends" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge)](https://www.linkedin.com/in/muhammad-umar-rauf/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-umar-rauf/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umarrauf466@gmail.com)
-![Location](https://img.shields.io/badge/Lahore,_Pakistan-7C3AED?style=for-the-badge)
+![Location](https://img.shields.io/badge/Lahore,_Pakistan-5C1220?style=for-the-badge)
 
-</div>
 </div>
 
 ## 🚀 About Me
 
-I'm a full-stack software engineer with about **2.5 years of experience** building mobile apps, websites and the backend systems behind them. I've been at **Metaviz AI** in Lahore since January 2025, working on client products in health, e-commerce, business management and social networking.
+I'm Muhammad Umar Rauf, a full stack developer based in Lahore, Pakistan. I started working in July 2024, first through internships and personal projects. In January 2025 I joined Metaviz, and then moved to Metaviz AI, where I now work on AI automation, voice agents and full stack development.
 
-Mobile is my main strength. I build Flutter apps from scratch, from the first screen to the store release, and I publish them to **Google Play** and the **App Store** myself. On most projects I also build the backend, so the app and its APIs are designed to work together.
+So far I have published 5+ apps on Google Play and the App Store, with many more projects currently in development and close to going live.
 
-**What I bring to a team:**
+**My expertise:**
 
-- 📱 **Mobile apps:** Flutter apps for iOS and Android, using BLoC, Riverpod and Provider for state management
-- ⚙️ **Backend and APIs:** services built with Node.js, FastAPI and Strapi
-- 🌐 **Web development:** websites built with React, Next.js and TypeScript
-- 🤖 **AI automation:** contributions to live projects using Retell AI and n8n
-- 🚀 **End-to-end ownership:** building, testing, releasing and improving the features I work on
-
-I'm now taking this further with AI chatbots inside mobile apps, voice call agents and CRM apps.
-
-
-## 📊 Highlights
-
-<div align="center">
-
-![Contributions](https://img.shields.io/badge/GitHub_Contributions-2,100%2B_in_the_past_year-0A66C2?style=for-the-badge)
-![Pull requests](https://img.shields.io/badge/Pull_Requests-30_merged_in_Dec_2026-6A11CB?style=for-the-badge)
-![Published apps](https://img.shields.io/badge/Published_On-Google_Play_%26_App_Store-E0457B?style=for-the-badge)
-
-</div>
+- 📱 Mobile app development with Flutter and Dart for iOS and Android, with native Swift and Kotlin code inside Flutter projects when a feature needs it
+- 🛍️ Marketplace apps, e commerce apps, a Shopify app, an ERP mobile app, and social and community apps
+- 🥗 Nutrition and health products, business management tools, SaaS products, and many other mobile and web projects
+- 🌐 Websites, admin panels and dashboards with React, Next.js and TypeScript
+- ⚙️ Backends with FastAPI, Node.js, Strapi, Firebase and Supabase
+- 🔌 REST APIs, API integration, Stripe payments, in app purchases and Adapty subscriptions
+- 🤖 AI voice agents and chatbots with Retell AI, automations with n8n and GoHighLevel, and AI integration in mobile and web products
+- 👁️ Computer vision with YOLOv8, including a smart waste management system and a face recognition attendance system
+- 🏗️ Clean Architecture with BLoC, Riverpod and Provider for state management
 
 ## 💼 Featured Work
 
@@ -109,13 +99,13 @@ A website built from scratch with Next.js, React and TypeScript, covering fronte
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-**🔄 State Management**
+**🔄 State Management and Architecture**
 
 ![BLoC](https://img.shields.io/badge/BLoC-1E88E5?style=for-the-badge)
 ![Riverpod](https://img.shields.io/badge/Riverpod-00897B?style=for-the-badge)
 ![Provider](https://img.shields.io/badge/Provider-5E35B1?style=for-the-badge)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-111111?style=for-the-badge)
 
 **🌐 Web**
 
@@ -128,42 +118,56 @@ A website built from scratch with Next.js, React and TypeScript, covering fronte
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Strapi](https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white)
 
-**🤖 AI, Tools & Release**
+**🤖 AI, Payments and Release**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Retell AI](https://img.shields.io/badge/Retell_AI-111111?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-188BF6?style=for-the-badge)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00B0F0?style=for-the-badge)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Google Play](https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)
 ![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
 
-## 🧠 Core Skills
 
-| Area | What I do |
-|---|---|
-| 🏗️ **App architecture** | Keep UI, business logic and data in separate layers, so features are easier to change |
-| 🔄 **State management** | Use BLoC, Riverpod or Provider to manage loading, success, empty and error states |
-| 🎨 **Frontend and UI** | Turn designs into responsive screens with reusable components |
-| 🔌 **API integration** | Connect apps to REST APIs and keep user sessions working reliably |
-| 🛡️ **Error handling** | Handle timeouts and failed requests with clear messages and retry options |
-| 🧪 **Testing** | Test my own features before they are released |
-| 🚀 **App release** | Publish apps to Google Play and the App Store |
-| 🤝 **Version control** | Manage Git branches and pull requests across shared repositories |
+## 💼 Experience
 
-## 🔭 What's Next
+- 🤖 **Full Stack Developer, AI Automation and Voice Agents** at Metaviz AI, February 2026 to present
+- 📱 **Flutter Developer** at Metaviz, January 2025 to January 2026
+- 🎓 **Software Developer Trainee** at Punjab Information Technology Board, August 2024 to December 2024
+- 🌱 **Mobile App Development Intern** at Synovus, June 2024 to July 2024
 
-- 💬 **AI chatbots in mobile apps:** assistants that remember the conversation and answer from an app's own data
-- 📞 **Voice call agents:** phone agents built with Retell AI, with n8n running the follow-up steps
-- 📇 **CRM mobile apps:** tools for managing leads, customers and follow-ups from a phone
-- 📂 **Public projects:** open code that shows how I structure and build these systems
+## 🎓 Education
+
+- 🏫 **BS Computer Science** from National College of Business Administration and Economics, 2020 to 2024
+
+## 🏆 Highlights
+
+- 🚀 5+ apps published on Google Play and the App Store
+- 📱 Marketplace, e commerce, ERP, social, health and SaaS products built end to end
+- 🤖 AI voice agents and chatbots built with Retell AI, n8n and GoHighLevel
+
+## 🎯 Future Goals
+
+- 🤖 Build AI voice agents and chatbots that businesses use every day
+- 📱 Publish more full stack products on Google Play and the App Store
+- 🌍 Keep growing as a developer who can build the complete product, from first screen to launch
+
+## 🔭 Current Focus
+
+- AI voice agents and chatbots for real business use, with Retell AI, n8n and GoHighLevel
+- Full stack products where the mobile app, website and backend are built together
+- Publishing and improving apps on Google Play and the App Store
 
 <div align="center">
 
 ## 🤝 Let's Connect
 
-Have a role or a product to discuss? Message me on [LinkedIn](https://www.linkedin.com/in/muhammad-umar-rauf/) or email [umarrauf466@gmail.com](mailto:umarrauf466@gmail.com).
+Message me on [LinkedIn](https://www.linkedin.com/in/muhammad-umar-rauf/) or email [umarrauf466@gmail.com](mailto:umarrauf466@gmail.com).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:6A11CB,100:E0457B&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0A10,50:5C1220,100:8A1E2D&height=110&section=footer" width="100%" alt="" />
 
 </div>

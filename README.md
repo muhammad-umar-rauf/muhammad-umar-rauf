@@ -175,6 +175,6 @@ A website built from scratch with Next.js, React and TypeScript, covering fronte
 
 Message me on [LinkedIn](https://www.linkedin.com/in/muhammad-umar-rauf/) or email [umarrauf466@gmail.com](mailto:umarrauf466@gmail.com).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0A10,50:5C1220,100:8A1E2D&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:2B0A10,50:5C1220,100:8A1E2D&height=90&section=footer" width="100%" alt="" />
 
 </div>

@@ -9,6 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-umar-rauf/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umarrauf466@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923048640466)
+[![Discord](https://img.shields.io/badge/Discord-umarrauf466-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/umarrauf466)
 ![Location](https://img.shields.io/badge/Lahore,_Pakistan-5C1220?style=for-the-badge)
 
 </div>

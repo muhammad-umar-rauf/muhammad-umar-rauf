@@ -146,6 +146,13 @@ A website built from scratch with Next.js, React and TypeScript, covering fronte
 
 ## 🏆 Highlights
 
+<div align="center">
+
+![Contributions](https://img.shields.io/badge/GitHub_Contributions-2,200%2B_in_the_past_year-5C1220?style=for-the-badge)
+![Published apps](https://img.shields.io/badge/Published_On-Google_Play_%26_App_Store-C9A227?style=for-the-badge)
+
+</div>
+
 - 🚀 5+ apps published on Google Play and the App Store
 - 📱 Marketplace, e commerce, ERP, social, health and SaaS products built end to end
 - 🤖 AI voice agents and chatbots built with Retell AI, n8n and GoHighLevel
